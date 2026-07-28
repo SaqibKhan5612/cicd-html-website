@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saqib Khan | Software Engineer</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', sans-serif; background: #0a0a0f; color: #e2e8f0; }
+  nav { position: fixed; top: 0; width: 100%; background: rgba(10,10,15,0.95); backdrop-filter: blur(10px); padding: 16px 60px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1e1e2e; z-index: 999; }
+  .logo { font-size: 20px; font-weight: 700; color: #a78bfa; }
+  .nav-links a { color: #94a3b8; text-decoration: none; margin-left: 30px; font-size: 14px; transition: color 0.3s; }
+  .nav-links a:hover { color: #a78bfa; }
+  .hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 100px 20px 60px; background: radial-gradient(ellipse at top, #1a0a2e 0%, #0a0a0f 60%); }
+  .hero-badge { background: rgba(167,139,250,0.1); border: 1px solid #a78bfa; border-radius: 30px; padding: 6px 18px; font-size: 13px; color: #a78bfa; display: inline-block; margin-bottom: 24px; }
+  .hero h1 { font-size: 56px; font-weight: 800; margin-bottom: 12px; background: linear-gradient(135deg, #a78bfa, #60a5fa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .hero .role { font-size: 20px; color: #94a3b8; margin-bottom: 20px; }
+  .hero p { font-size: 16px; color: #64748b; max-width: 600px; margin: 0 auto 36px; line-height: 1.8; }
+  .btn { background: linear-gradient(135deg, #a78bfa, #60a5fa); color: white; padding: 12px 32px; border-radius: 30px; text-decoration: none; font-weight: 600; font-size: 15px; display: inline-block; }
+  section { padding: 80px 60px; max-width: 1100px; margin: 0 auto; }
+  .section-title { font-size: 32px; font-weight: 700; margin-bottom: 10px; color: #e2e8f0; }
+  .section-sub { color: #64748b; margin-bottom: 40px; font-size: 15px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+  .card { background: #111827; border: 1px solid #1e293b; border-radius: 16px; padding: 28px; transition: border-color 0.3s; }
+  .card:hover { border-color: #a78bfa; }
+  .card-icon { font-size: 32px; margin-bottom: 14px; }
+  .card h3 { font-size: 18px; font-weight: 600; margin-bottom: 8px; color: #e2e8f0; }
+  .card p { font-size: 14px; color: #64748b; line-height: 1.7; }
+  .skills-grid { display: flex; flex-wrap: wrap; gap: 12px; }
+  .skill-tag { background: rgba(167,139,250,0.1); border: 1px solid rgba(167,139,250,0.3); color: #a78bfa; padding: 8px 18px; border-radius: 30px; font-size: 13px; }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+  .about-text p { color: #94a3b8; line-height: 1.9; font-size: 15px; margin-bottom: 16px; }
+  .info-list { list-style: none; }
+  .info-list li { padding: 10px 0; border-bottom: 1px solid #1e293b; font-size: 14px; color: #94a3b8; }
+  .info-list li span { color: #a78bfa; font-weight: 600; margin-right: 10px; }
+  footer { text-align: center; padding: 40px; border-top: 1px solid #1e293b; color: #475569; font-size: 13px; }
+  @media(max-width:768px) { nav { padding: 16px 20px; } .hero h1 { font-size: 36px; } section { padding: 60px 20px; } .about-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Saqib Khan</div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div>
+    <div class="hero-badge">🎓 BSSE Student — STMU, Reg# 0064</div>
+    <h1>Saqib Khan</h1>
+    <div class="role">Software Engineer & Cloud Enthusiast</div>
+    <p>Passionate about building intelligent systems, automating workflows, and deploying scalable applications on the cloud.</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </div>
+</div>
+
+<section id="about">
+  <div class="about-grid">
+    <div class="about-text">
+      <div class="section-title">About Me</div>
+      <div class="section-sub">Software Engineering Student</div>
+      <p>I am a Bachelor of Software Engineering student at Shifa Tameer-e-Millat University (STMU), Islamabad. I have hands-on experience in cloud computing, AI automation, and modern DevOps practices.</p>
+      <p>I enjoy working on real-world projects that combine AI, automation, and cloud infrastructure to solve practical problems.</p>
+    </div>
+    <div>
+      <ul class="info-list">
+        <li><span>Name:</span> Saqib Khan</li>
+        <li><span>Reg#:</span> 0064</li>
+        <li><span>Program:</span> BSSE</li>
+        <li><span>University:</span> STMU, Islamabad</li>
+        <li><span>Domain:</span> saqibkhan.stmu.online</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-title">Skills & Technologies</div>
+  <div class="section-sub">What I work with</div>
+  <div class="skills-grid">
+    <span class="skill-tag">Python</span>
+    <span class="skill-tag">Docker</span>
+    <span class="skill-tag">AWS EC2</span>
+    <span class="skill-tag">GitHub Actions</span>
+    <span class="skill-tag">CI/CD Pipelines</span>
+    <span class="skill-tag">Agentic AI</span>
+    <span class="skill-tag">n8n Automation</span>
+    <span class="skill-tag">Nginx</span>
+    <span class="skill-tag">Linux (Ubuntu)</span>
+    <span class="skill-tag">WordPress</span>
+    <span class="skill-tag">HTML & CSS</span>
+    <span class="skill-tag">Software Quality Engineering</span>
+    <span class="skill-tag">Machine Learning</span>
+    <span class="skill-tag">Streamlit</span>
+    <span class="skill-tag">MySQL / MariaDB</span>
+    <span class="skill-tag">Apache</span>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-title">Projects</div>
+  <div class="section-sub">Things I have built and deployed</div>
+  <div class="cards">
+    <div class="card">
+      <div class="card-icon">🤖</div>
+      <h3>Agentic AI Workflows</h3>
+      <p>Built intelligent AI agents using n8n automation platform to automate complex multi-step workflows without manual intervention.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🏥</div>
+      <h3>AI Disease Prediction App</h3>
+      <p>Machine learning based disease prediction system built with Python and Streamlit that generates smart health reports for users.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🐳</div>
+      <h3>Python App on Docker</h3>
+      <p>Containerized a Python web application using Docker and deployed it live on AWS EC2 via saqibkhan.python.stmu.online.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">⚙️</div>
+      <h3>CI/CD Pipeline</h3>
+      <p>Implemented a full GitHub Actions CI/CD pipeline that automatically deploys HTML website to a Linux server on every git push.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🌐</div>
+      <h3>WordPress on AWS EC2</h3>
+      <p>Deployed a fully functional WordPress website on AWS EC2 with Apache, MariaDB, and PHP stack accessible via custom domain.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🐛</div>
+      <h3>AI Bug Triage System</h3>
+      <p>Designed an IEEE 730 compliant SQA Plan for an AI-powered bug reporting and auto-triage system for Software Quality Engineering.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-title">Contact</div>
+  <div class="section-sub">Get in touch</div>
+  <div class="cards">
+    <div class="card">
+      <div class="card-icon">🌍</div>
+      <h3>Domain</h3>
+      <p>saqibkhan.stmu.online</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">💻</div>
+      <h3>GitHub</h3>
+      <p>github.com/SaqibKhan5612</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🏫</div>
+      <h3>University</h3>
+      <p>Shifa Tameer-e-Millat University, Islamabad</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Saqib Khan &nbsp;|&nbsp; BSSE Reg# 0064 &nbsp;|&nbsp; STMU Islamabad &nbsp;|&nbsp; 2026</p>
+</footer>
+
+</body>
+</html>
